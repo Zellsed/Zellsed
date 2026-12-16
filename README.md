@@ -1,61 +1,37 @@
-<!-- Trungquandev -->
-<a href="#" target="_blank">
-  <img src="svg/trungquandev.svg" width="1200" alt="trungquandev-official" />
-</a>
+# Quach Ngoc Huy
 
-<h2 align="center">🛠 Technologies and Tools 🛠</h2>
-<br>
-<!-- https://simpleicons.org/ -->
-<span><img src="https://img.shields.io/badge/VS%20Code-282C34?logo=visual-studio-code&logoColor=007ACC" alt="Visual Studio Code logo" title="Visual Studio Code" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/HTML5-282C34?logo=html5&logoColor=E34F26" alt="HTML5 logo" title="HTML5" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/CSS3-282C34?logo=css3&logoColor=1572B6" alt="CSS3 logo" title="CSS3" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/JavaScript-282C34?logo=javascript&logoColor=F7DF1E" alt="JavaScript logo" title="JavaScript" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/ReactJS-282C34?logo=react&logoColor=61DAFB" alt="ReactJS logo" title="ReactJS" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Node.js-282C34?logo=node.js&logoColor=00F200" alt="Node.js logo" title="Node.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Next.js-282C34?logo=next.js&logoColor=#000000" alt="Next.js logo" title="Next.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Ethers JS-282C34?logo=ethers&logoColor=##2535A0" alt="Ethers logo" title="EThers" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Web3.js-282C34?logo=web3.js&logoColor=#F16822" alt="Web3.js logo" title="Web3.js" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Blockchain-282C34?logo=blockchaindotcom&logoColor=#121D33" alt="#Blockchain logo" title="Blockchain" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Solidity-282C34?logo=solidity&logoColor=#363636" alt="#Solidity logo" title="Solidity" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Ethereum-282C34?logo=ethereum&logoColor=#3C3C3D" alt="#Ethereum logo" title="Ethereum" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Ton FunC-282C34?logo=ton&logoColor=#0098EA" alt="#Ton logo" title="ton" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Nestjs-282C34?logo=nestjs&logoColor=#E0234E" alt="#Nestjs logo" title="Nestjs" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Typescript-282C34?logo=typescript&logoColor=#3178C6" alt="#Typescript logo" title="typescript" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Postman-282C34?logo=postman&logoColor=#FF6C37" alt="#Postman logo" title="postman" height="25" /></span>
-&nbsp;
-<span><img src="https://img.shields.io/badge/Postgresql-282C34?logo=postgresql&logoColor=#4169E1" alt="#Postgresql logo" title="postgresql" height="25" /></span>
-&nbsp;
+**AI Engineer — LLM / Agentic AI / Applied AI** · Hanoi, Vietnam
 
-<br>
-<h2 align="center">👽 Where to find me 👽</h2>
-</br>
+I build LLM tool-calling agents and the backend around them: tool layers, structured output, retrieval, evaluation, and approval and audit controls. About two years of software engineering, working on AI systems since late 2025.
 
-<!-- https://icons8.com -->
-<div align="center">
-  <a href="https://www.facebook.com/yk.zed" target="blank">
-    <img src="https://img.icons8.com/bubbles/100/000000/facebook-new.png" alt="trungquandev-facebook" />
-  </a>
-</div>
-<br>
+## Selected work
 
-<br>
-<h2 align="center">📑 My Favorites Quote 📑</h2>
-<br>
-<a href="#" target="_blank">
-  <img src="svg/trungquandev-quotes.svg" width="846" height="150" alt="trungquandev-official" />
-</a>
+**SmartWO — AI agent for manufacturing work-order readiness** · team of 4 · 11/2026 – present · *private repository (built on simulated MES data, in development)*
+Rules and SQL decide readiness; the LLM only explains; a person approves every state change. My part:
+- Agent tool layer (LangChain tools with Pydantic schemas) and the incident-interpretation and shift-handover LLM features.
+- Chat endpoint pieces: PostgreSQL checkpointer, per-turn audit, grounding status.
+- Most of the FastAPI + PostgreSQL backend: domain rules for readiness and rescheduling, repositories, services, API, Alembic migrations, and the backend tests (shared with teammates).
+- Part of the Gate 3 evaluation datasets and runner.
+
+The agent core, prompts and most of the eval work were led by teammates. The code is private, so I can walk through it in an interview rather than link it.
+
+**[Mini Hackathon AI — multi-marketplace order-fee agent](https://github.com/thanhhale288/K5-L3-Day15-Hallucination-AI-Product-Hackathon)** · team of 4 · 11/2026 · public
+Agent that explains where an e-commerce seller's money went on each order across three marketplaces. I owned the AI agent: tool contracts, the tool loop, number and rule checks, prompts and model wiring. On the team's own 30-case benchmark the pass rate went from 21/30 to 30/30 after I fixed a prompt that wrongly refused valid orders (details in the repo's `eval/report.md`).
+
+**[Problem-AI-KCN](https://github.com/Zellsed/Problem-AI-KCN)** · personal · small
+Local retrieval over industrial documents: BM25 + semantic search fused with Reciprocal Rank Fusion.
+
+**[Python-document-api](https://github.com/Zellsed/Python-document-api)** · personal · learning project
+FastAPI, PostgreSQL, Redis cache and pytest fixtures.
+
+## Technical focus
+
+- **AI:** tool-calling agents (LangChain, LangGraph), structured output (Pydantic), retrieval and RAG (BM25, embeddings, RRF), agent evaluation, guardrails and human-in-the-loop approval.
+- **Backend:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, pytest, Docker.
+- **Frontend:** React (supporting only).
+
+## Background
+
+- **Vyansoft** — AI/LLM engineer, 10/2025 – 08/2026: image-recognition LLM workflow, a RAG pipeline on pgvector, and semantic/hybrid search. Employer code, not public.
+- **Nexrise Solutions** — backend developer, 05/2024 – 10/2025 (NestJS, PostgreSQL).
+- Older repositories here (2024–2025) are NestJS and Web3 projects from before I moved to AI. Course labs from the AITC programme are not listed.
